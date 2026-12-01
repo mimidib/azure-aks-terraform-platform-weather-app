@@ -29,7 +29,7 @@ resource "azurerm_storage_account" "githubactions" {
 
 resource "azurerm_storage_container" "tfstate" {
   storage_account_id    = azurerm_storage_account.githubactions.id
-  name                  = "tfstate-cont"
+  name                  = "tfstate"
   container_access_type = "private"
 }
 
